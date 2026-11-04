@@ -1,0 +1,260 @@
+{
+  "app": "wms",
+  "version": 1,
+  "exportedAt": "2026-10-31T07:15:50.051Z",
+  "products": [
+    {
+      "id": "mvw2e9ice7c6e6",
+      "createdAt": "2026-10-31T07:13:24.900Z",
+      "name": "كانسون",
+      "sku": "222",
+      "category": "احمر",
+      "purchasePrice": 200,
+      "salePrice": 300,
+      "minStock": 100,
+      "qty": 50
+    },
+    {
+      "id": "mvw2gjcjt9qwj2",
+      "createdAt": "2026-10-31T07:15:10.963Z",
+      "name": "لابتوب Dell Latitude 5440",
+      "sku": "LT-1001",
+      "category": "إلكترونيات",
+      "purchase": 18500,
+      "sale": 21900,
+      "qty": 6,
+      "min": 3
+    },
+    {
+      "id": "mvw2gjcmho0xdl",
+      "createdAt": "2026-10-31T07:15:10.966Z",
+      "name": "ماوس لاسلكي Logitech M240",
+      "sku": "MS-2044",
+      "category": "إكسسوارات",
+      "purchase": 320,
+      "sale": 450,
+      "qty": 35,
+      "min": 10
+    },
+    {
+      "id": "mvw2gjcn0pdeuh",
+      "createdAt": "2026-10-31T07:15:10.967Z",
+      "name": "تونر طابعة HP 85A",
+      "sku": "TN-0085",
+      "category": "مستهلكات",
+      "purchase": 540,
+      "sale": 750,
+      "qty": 11,
+      "min": 8
+    },
+    {
+      "id": "mvw2gjco6vaixh",
+      "createdAt": "2026-10-31T07:15:10.968Z",
+      "name": "مكتب خشبي 140 سم",
+      "sku": "FR-3300",
+      "category": "أثاث",
+      "purchase": 2400,
+      "sale": 3150,
+      "qty": 12,
+      "min": 4
+    },
+    {
+      "id": "mvw2gjcqpx37ml",
+      "createdAt": "2026-10-31T07:15:10.970Z",
+      "name": "شاشة LG 27 بوصة",
+      "sku": "SC-2700",
+      "category": "إلكترونيات",
+      "purchase": 5200,
+      "sale": 6400,
+      "qty": 0,
+      "min": 2
+    },
+    {
+      "id": "mvw2gjcrgwxz8n",
+      "createdAt": "2026-10-31T07:15:10.971Z",
+      "name": "كيبورد ميكانيكي Redragon",
+      "sku": "KB-7761",
+      "category": "إكسسوارات",
+      "purchase": 610,
+      "sale": 850,
+      "qty": 18,
+      "min": 6
+    },
+    {
+      "id": "mvw2gjctpwvdp6",
+      "createdAt": "2026-10-31T07:15:10.973Z",
+      "name": "كابل HDMI 2 متر",
+      "sku": "CB-1102",
+      "category": "إكسسوارات",
+      "purchase": 85,
+      "sale": 150,
+      "qty": 60,
+      "min": 20
+    },
+    {
+      "id": "mvw2gjcwlnf9vl",
+      "createdAt": "2026-10-31T07:15:10.976Z",
+      "name": "وحدة UPS APC 650VA",
+      "sku": "PW-0650",
+      "category": "إلكترونيات",
+      "purchase": 1750,
+      "sale": 2250,
+      "qty": 4,
+      "min": 5
+    },
+    {
+      "id": "mvw2gjcyljdlvd",
+      "createdAt": "2026-10-31T07:15:10.978Z",
+      "name": "ورق طباعة A4 (500 ورقة)",
+      "sku": "PP-0501",
+      "category": "أدوات مكتبية",
+      "purchase": 130,
+      "sale": 175,
+      "qty": 90,
+      "min": 30
+    },
+    {
+      "id": "mvw2gjd068vtx8",
+      "createdAt": "2026-10-31T07:15:10.980Z",
+      "name": "كابل شبكة Cat6 3 متر",
+      "sku": "CB-1203",
+      "category": "إكسسوارات",
+      "purchase": 45,
+      "sale": 90,
+      "qty": 25,
+      "min": 15
+    }
+  ],
+  "movements": [
+    {
+      "id": "mvw2e9iczc3knz",
+      "createdAt": "2026-10-31T07:13:24.900Z",
+      "type": "in",
+      "productId": "mvw2e9ice7c6e6",
+      "productName": "كانسون",
+      "productSku": "222",
+      "qty": 100,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2fnx0t079fy",
+      "createdAt": "2026-10-31T07:14:30.228Z",
+      "type": "out",
+      "productId": "mvw2e9ice7c6e6",
+      "productName": "كانسون",
+      "productSku": "222",
+      "qty": 50,
+      "note": "احمر"
+    },
+    {
+      "id": "mvw2gjcjho068u",
+      "createdAt": "2026-10-31T07:15:10.963Z",
+      "type": "in",
+      "productId": "mvw2gjcjt9qwj2",
+      "productName": "لابتوب Dell Latitude 5440",
+      "productSku": "LT-1001",
+      "qty": 8,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjcm3nnam2",
+      "createdAt": "2026-10-31T07:15:10.966Z",
+      "type": "in",
+      "productId": "mvw2gjcmho0xdl",
+      "productName": "ماوس لاسلكي Logitech M240",
+      "productSku": "MS-2044",
+      "qty": 35,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjco0an7xj",
+      "createdAt": "2026-10-31T07:15:10.968Z",
+      "type": "in",
+      "productId": "mvw2gjcn0pdeuh",
+      "productName": "تونر طابعة HP 85A",
+      "productSku": "TN-0085",
+      "qty": 6,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjco2mr9rr",
+      "createdAt": "2026-10-31T07:15:10.968Z",
+      "type": "in",
+      "productId": "mvw2gjco6vaixh",
+      "productName": "مكتب خشبي 140 سم",
+      "productSku": "FR-3300",
+      "qty": 12,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjcrafqafw",
+      "createdAt": "2026-10-31T07:15:10.971Z",
+      "type": "in",
+      "productId": "mvw2gjcrgwxz8n",
+      "productName": "كيبورد ميكانيكي Redragon",
+      "productSku": "KB-7761",
+      "qty": 18,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjctsmckmi",
+      "createdAt": "2026-10-31T07:15:10.973Z",
+      "type": "in",
+      "productId": "mvw2gjctpwvdp6",
+      "productName": "كابل HDMI 2 متر",
+      "productSku": "CB-1102",
+      "qty": 60,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjcwcn7r6x",
+      "createdAt": "2026-10-31T07:15:10.976Z",
+      "type": "in",
+      "productId": "mvw2gjcwlnf9vl",
+      "productName": "وحدة UPS APC 650VA",
+      "productSku": "PW-0650",
+      "qty": 4,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjcy9k2fzd",
+      "createdAt": "2026-10-31T07:15:10.978Z",
+      "type": "in",
+      "productId": "mvw2gjcyljdlvd",
+      "productName": "ورق طباعة A4 (500 ورقة)",
+      "productSku": "PP-0501",
+      "qty": 90,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjd05jb64a",
+      "createdAt": "2026-10-31T07:15:10.980Z",
+      "type": "in",
+      "productId": "mvw2gjd068vtx8",
+      "productName": "كابل شبكة Cat6 3 متر",
+      "productSku": "CB-1203",
+      "qty": 25,
+      "note": "رصيد افتتاحي"
+    },
+    {
+      "id": "mvw2gjd20pnim9",
+      "createdAt": "2026-10-31T07:15:10.982Z",
+      "type": "out",
+      "productId": "mvw2gjcjt9qwj2",
+      "productName": "لابتوب Dell Latitude 5440",
+      "productSku": "LT-1001",
+      "qty": 2,
+      "note": "طلب عميل #1054"
+    },
+    {
+      "id": "mvw2gjd4ykp8z7",
+      "createdAt": "2026-10-31T07:15:10.984Z",
+      "type": "in",
+      "productId": "mvw2gjcn0pdeuh",
+      "productName": "تونر طابعة HP 85A",
+      "productSku": "TN-0085",
+      "qty": 5,
+      "note": "مورد: شركة الأثاث الحديث"
+    }
+  ]
+}
